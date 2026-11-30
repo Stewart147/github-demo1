@@ -1,2 +1,5 @@
 # github-demo1
 This repository is going to demonstrate how to create a branch or 2 and merge back into main branch it will have several issues to show snapshots of the project.
+A basic webpage will be created in the main branch.
+The webpage will be styled in the 2nd styled branch and JavaScript will be added in the 3rd  javaScript branch.
+Finally once completed the project will be merged into the main branch and cloned to a local Desktop PC.

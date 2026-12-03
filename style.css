@@ -1,0 +1,170 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fffdf9;
+   /* color: #222; */
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #4d20bd;      
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-bottom: 5px;
+}
+
+
+
+/* Section sales*/
+.sales {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Image */
+img {
+   /* display: block; */
+   width: 100%;
+    max-width: 300px; 
+  /*  width: 80%;
+    max-width: 200px; */
+    height: auto;
+    border-radius: 8px;
+    align-self: center; 
+}
+
+
+.sales p {
+    color: #615959;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    letter-spacing: 4px;
+}
+
+/* Section count styling */
+.count {
+    background-color: cyan;
+    border: 1px solid black;
+    padding: 40px;
+    margin: 20px;
+}
+
+.count h2 {
+    color: white;
+    text-align: center;
+    /* transform text to uppercase */
+    text-transform: uppercase;
+    /* add spacing between letters */
+    letter-spacing: 4px;
+}
+
+.year {
+    font-size: 5em;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* styles for container holding days,hours,minutes,seconds. 00 00 00 00 */
+.countdown {
+    margin: 30px;
+    background-color: rgba(0, 0, 0, 0.1);
+    width: 100%;
+    color: white;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* target each individual div within countdown container */
+.countdown div {
+    margin: 0 15px;
+    font-size: 2.5em;
+    font-weight: 500;
+    /* moves 00's slightly up vertically as want to add text below */
+    margin-top: -25px;
+    /* position relative as is parent */
+    position: relative;
+    text-align: center; /* centers div when page resizes */
+    width: 100px; /* spaces out container */
+}
+
+/* use pseudo element empty to begin with */
+.countdown div::before {
+    content: "";
+    /* position absolute as is child */
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    font-size: .35em;
+    line-height: 35px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+    width: 100%;
+    height: 35px;
+}
+
+.countdown #day::before {
+    content: "Days";
+}
+
+.countdown #hour::before {
+    content: "Hours";
+}
+
+.countdown #minute::before {
+    content: "Minutes";
+}
+
+.countdown #second::before {
+    content: "Seconds";
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 30px;
+}
+
+/* Responsive Layout  triggers if > 768px */
+@media (min-width: 768px) {
+    .sales {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    img {
+        flex-shrink: 0;              /* stops image from shrinking default is flex-shrink: 1 which */         
+        margin-right: 20px;          /* shrinks with size */
+    }
+
+    .sales p {
+        flex-grow: 1;                 /*  lets details text grow or shrink to fill relevant space */
+    }
+}
+
